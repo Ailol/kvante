@@ -1,6 +1,7 @@
 # kvante ♡
 So welcome to my field in quantum ♡ 
 
+rule of thumb: `1 px = 4 kurant `
 
 `quorán from v'halla-allah'v flew with ADVANCED tech ADVAAANCED!! in 21  ♡ `
 
