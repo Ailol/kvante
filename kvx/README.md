@@ -1,32 +1,28 @@
-# kvx · FOV
+# kvx · FOV and formations
 
-Spatial evidence for AI, independent of rendering and model weights.
-
-The first deterministic kernel clips a source rectangle to a viewport without changing the original geometry when a separate output is supplied. It accepts absolute signed xywh coordinates, in thousandths of a pixel, with positive width and height and half-open bounds. An invalid, empty or invisible rectangle yields zero area and zero bounds (null arguments return zero without writing). Area is expressed in millionths of a square pixel. Inputs and output may alias intentionally.
-
-Example: 20% of a 1200-pixel containing block is 240 px; height 53.46 px is represented by 53460. The caller resolves percentages and retains original layout metadata; the kernel does not parse CSS or infer text semantics. No renderer, model, heap allocation, external service or operating-system calls in the kernel.
+The C99 kernel retains exact spatial evidence independently of synthetic model weights. FOV uses signed integer thousandths of a pixel, absolute xywh, positive extents and half-open bounds. The caller resolves layout percentages. The area is in millionths of a square pixel. Null pointers return zero without writes; invalid or invisible rectangles return zero bounds. Input/output may alias intentionally.
 
 ```text
-kvx/
-  .sfx/fov.c       deterministic spatial function
-  .ket/fov-test.c  exact geometry verification
+.xet  weights and complements
+.zet  synthetic model paths
+.fx   effects base (.*fx is a formation family, not a literal Windows filename)
+.pfx  partiklez / four-bit grain
+.sfx  functions and bitwise / FOV, Nfuri, VANTA, Hexabinari
+.set  kuant' kurant / soft-guided synthetic weights
+.ket  deterministic evidence and tests
 ```
 
-Proposed later formations: .xet complement weights; .zet synthetic model paths; .*fx effects family; .pfx particle grain; .set soft-guided model weights (hope, belief, enjoyment are synthetic labels, not feelings or assertions of truth). Keep these separate from exact .ket evidence. VANTA and Hexabinari integration are future work.
+The three synthetic paths (explore, verify, create) supply 16-bit hope, belief and enjoyment weights. These are model parameters only; belief is not factual confidence, hope and enjoyment are not claims about subjective experience. The initial weights are illustrative, not trained. No external inputs, networking, personalization, autonomous action or modification of geometry.
 
-From the repository root:
+Nfuri uses an unsigned 64-bit reference lowering, with rotation modulo 64; VANTA retains the complementary masked bits. The original is exactly recoverable when B, turn and both outputs are retained. Hexabinari returns bitwise even parity, not equality of all operands; four-bit grains round-trip exactly. This does not claim arbitrary-width support, physical charge preservation or Pico execution. Femto is not an operational target.
 
-```sh
-cc -std=c99 -O2 -Wall -Wextra -Werror -fsanitize=address,undefined kvx/.ket/fov-test.c -o fov-test
-./fov-test
-```
-
-On Windows (GCC installed):
+## Windows (GCC installed)
 
 ```powershell
 gcc -std=c99 -O2 -Wall -Wextra -Werror kvx/.ket/fov-test.c -o fov-test.exe; if ($LASTEXITCODE -eq 0) { .\fov-test.exe }
+gcc -std=c99 -O2 -Wall -Wextra -Werror kvx/.ket/kvx-test.c kvx/.sfx/field.c kvx/.sfx/fov.c kvx/.fx/effects.c kvx/.pfx/grain.c kvx/.xet/weights.c kvx/.zet/paths.c kvx/.set/guide.c -o kvx-test.exe; if ($LASTEXITCODE -eq 0) { .\kvx-test.exe }
 ```
 
-The grid oracle independently counts lattice cells, including negative offsets, empty rectangles and clipping. Explicit cases cover fractional coordinates, touching boundaries, extreme integer edges and input/output aliasing.
+On Unix, use cc and replace .exe output/run names accordingly. Add -fsanitize=address,undefined on supported hosts. The test suite covers 72,900 FOV grid cases, 8,388,608 sampled field split/restore cases, all 65,536 weight values for the tested interpolation conditions, 65,536 grain cases, 16 single-bit parity combinations, effects and FOV isolation. It is not exhaustive over all 64-bit inputs.
 
-Scope: rectangular 2D geometry only. Occlusion, transforms, DOM parsing, screenshots, semantic attention, adaptive weights and physical signal preservation are not implemented.
+No heap allocation or OS calls in the C kernels. Occlusion, DOM parsing, actual AI inference, mixed-star compiler syntax, physical phase/charge and browser integration remain future work.
