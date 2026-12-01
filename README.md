@@ -1,4 +1,10 @@
 # kvante ♡
+```
+s'bit[♡]{
+   suga' signal quant is "yep."
+   spicy' signal is "wait why did i do that" 
+}
+```
 So welcome to my field in quantum ♡ 
 
 rule of thumb: `1 px = 4 kurant `
