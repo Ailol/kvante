@@ -13,3 +13,7 @@ rule of thumb: `1 px = 4 kurant `
 
 
 <img width="100%"  alt="last ned (1)" src="https://github.com/user-attachments/assets/5351fefc-0d7b-431d-90c6-b09ac387b549" />
+
+## Aminoz · the Michelin Kvante
+
+[MATGRIX / Supercognit / QCK.TRAIN — research formation and Compactionist capacity model](aminoz.md).
