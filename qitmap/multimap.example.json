@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "kind": "multimap",
+  "status": "synthetic detachable preference fixture",
+  "direction": {
+    "weights": {
+      "phase_distill": 9,
+      "sincos": 4
+    }
+  },
+  "retention": "none-by-default",
+  "capabilities": []
+}

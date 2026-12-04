@@ -1,6 +1,6 @@
 # Qitmap · 1×1
 
-Keep it small. Qitmap maps Kvante formations to the [QSM KSM port](https://github.com/Ailol/qsm/blob/38934b0d24a413f91bb978a1bccd080262f882d0/port/kvante.ksm). Kitmap (toolkit map) is the product, represented by the first fixture here. Nitmap, Qitmap and Kitmap remain working names; separate repositories only if their responsibilities genuinely diverge.
+Keep it small. Qitmap maps Kvante formations to the [QSM KSM port](https://github.com/Ailol/qsm/blob/38934b0d24a413f91bb978a1bccd080262f882d0/port/kvante.ksm). Kitmap is the central inference cell; kitmap.json remains the first illustrative fixture. Multimap is the detachable personal direktional layer. Nitmap, Qitmap and Kitmap remain working names; separate repositories only if their responsibilities genuinely diverge.
 
 References, not runtime dependencies:
 - [Foundry Bips](https://github.com/Ailol/foundry/blob/1b77950b32e7d61d60b17f2790554ed7ff45a686/mikro/bips/readme.md): source-language semantics.
@@ -10,3 +10,7 @@ References, not runtime dependencies:
 - [Compaction Field](https://github.com/Ailol/compaction-field/tree/161be32f27742cc0b042740a333e3062d7c34ca0): research.
 
 Optional compaction preserves observable semantics, call identity, admission and order. No implicit Kombinit connection. The .ksm is a proposed contract; kitmap.json is a hand-authored fixture, not a generated product from a native executor. Existing Kvante code and QSM Non are unchanged. No Docker.
+
+## System formation
+
+[System diagram and boundaries](system.md) · [Kitmap inference contract](kitmap.ksm) · [Synthetic Multimap example](multimap.example.json) · [Reference checks](bench.kitmap.results.txt).

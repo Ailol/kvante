@@ -1,0 +1,9 @@
+Host JS reference checks (private execution; no runtime dependency added).
+Typed two-operation candidate matching: 800/800 PASS.
+Attach/detach ranking isolation: 800/800 PASS.
+Denied authorization or unproved rewrite checks: 810/810 PASS.
+Repeated planar rotations / intermediate-effect guard: 15/15 PASS.
+Adjacent n-gram extraction: 4/4 PASS.
+Total: 2429/2429 checks PASS.
+Model only: no actual KSM execution, statistical training, persisted map,
+secure deletion, permission enforcement or physical Wave timing tested.

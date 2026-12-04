@@ -1,0 +1,29 @@
+# Kitmap · inference cell · proposed grammar
+# Not an implemented parser or executable KSM backend.
+import "qitmap.ksm"
+
+kitmap {
+    infer(sequence, context, multimap=none):
+        require typed_semantics(sequence, context)
+        candidates ≡ original_formation(sequence)
+        candidates += match_ngrams(sequence, context, rules)
+        return rank(candidates, multimap)
+
+    rules:
+        (sin, cos) | (cos, sin) → sincos
+            require pure, same_input, same_numeric_contract
+            preserve output_order
+        rotate{2,n} → phase_distill
+            require pure, endpoint_only, same_plane, same_numeric_contract
+
+    realize(candidate, current, admission):
+        require source_semantics_verified(candidate)
+        require equivalence_verified_if_rewritten(candidate)
+        require explicit_distillation_request_if_rewritten(candidate)
+        return qitmap.run(candidate, current, admission)
+}
+# N-grams propose candidates, never prove equivalence.
+# No mandatory learning, personal map, network, grammar or runtime fallback.
+# Multimap ranks existing candidates; cannot add rules, admission or effects.
+# Keep original operations when proof fails. Unsupported semantics refuse.
+# Feedback is explicit; reverse information flow is not necessarily invertible.
