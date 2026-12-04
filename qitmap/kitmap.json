@@ -1,0 +1,33 @@
+{
+  "product": "kitmap",
+  "version": 1,
+  "status": "illustrative fixture",
+  "dictionary": [
+    {
+      "operation": "sincos",
+      "extent": 1,
+      "angle_unit": "radian",
+      "numeric_contract": "finite-real-reference",
+      "effect": "none"
+    }
+  ],
+  "calls": [
+    {
+      "id": 0,
+      "source": "qsm",
+      "argument": 0,
+      "formation": 0,
+      "admitted": true
+    }
+  ],
+  "expected": [
+    {
+      "id": 0,
+      "status": "ok",
+      "value": [
+        1,
+        0
+      ]
+    }
+  ]
+}

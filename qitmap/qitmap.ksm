@@ -1,0 +1,16 @@
+# Qitmap · Kvante 1x1 · declarative port contract
+port qsm:
+    repository "Ailol/qsm"
+    revision "38934b0d24a413f91bb978a1bccd080262f882d0"
+    entry "port/kvante.ksm"
+
+qitmap {
+    phase(theta):
+        require finite(theta)
+        return ksm.phase(theta)
+
+    run(formation, current, admission):
+        return ksm.port(formation, current, admission)
+}
+# No implicit networking, runtime fallback, container or admission.
+# Source semantics require verified adapters. Non remains independent.

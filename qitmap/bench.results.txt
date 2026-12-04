@@ -1,0 +1,7 @@
+Host mathematical reference; not native KSM execution.
+Ordered rotate/mask/XOR composition: 1152/1152 PASS; 9792 original stages.
+Descriptor sharing: 4096/4096 call records restored exactly.
+Admitted phase records: 3855/3855 equal numeric outputs; 241 denied records preserved.
+ASCII JSON: raw 772188 bytes; shared 309480 bytes; 2.495x ratio.
+Includes dictionary and per-call records. Host JS used privately; no JS dependency added.
+Original codecs, source adapters and hardware execution not tested.
